@@ -1,12 +1,12 @@
-Bienvenue dans notre wiki!
+# Bienvenue dans notre wiki!
 
-Sujet: Consommation de données des réseaux sociaux sur mobiles (impact environnemental, comparaison avec les autres applications)
+### Sujet: Consommation de données des réseaux sociaux sur mobiles (impact environnemental, comparaison avec les autres applications)
 
 Groupe 19:
-* Emmy BACCAM
-* Mouad AOUNI
-* Aissatou DIALLO
-* Boubacar DIALLO
+ * Emmy BACCAM
+ * Mouad AOUNI
+ * Aissatou DIALLO
+ * Boubacar DIALLO
 
-cahier d'avancement
+Cahier d'avancement ici.
 
