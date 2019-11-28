@@ -1,1 +1,6 @@
-Gérer un cahier d'avancement. Soit dans la partie Wiki du projet (voir le wiki de d3 par exemple.) Soit dans un dossier 'avancement' contenant un fichier markdown par étape. 
+## Brainstorming projet
+1. Situer le contexte
+2. Générer des idées
+3. Esquisser les données
+4. Cibler
+5. Raffiner
