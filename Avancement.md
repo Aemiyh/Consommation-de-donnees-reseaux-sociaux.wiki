@@ -1,6 +1,6 @@
 ## Brainstorming projet
 1. Situer le contexte
-![img1](https://raw.githubusercontent.com/Aemiyh/dataviz/master/photoWiki/20191127_173208.jpg)
+![img1](https://raw.githubusercontent.com/Aemiyh/dataviz/master/photoWiki/20191127_173208.png)
 2. Générer des idées
 
 
