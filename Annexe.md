@@ -9,3 +9,5 @@ https://www.mediametrie.fr/fr/lannee-internet-2018
 
 ## Savoir en moyenne combien on consomme afin d'estimer ...
 https://www.echosdunet.net/dossiers/estimer-sa-consommation-internet-sur-smartphone
+
+https://www.justaskgemalto.com/en/how-much-data-does-social-media-and-streaming-apps-use-when-roaming/
