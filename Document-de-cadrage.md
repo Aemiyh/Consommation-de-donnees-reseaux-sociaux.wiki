@@ -1,4 +1,4 @@
-Consommation de données des réseaux sociaux sur mobiles (impact environnemental, comparaison avec les autres applications)
+# Sujet: Consommation de données des réseaux sociaux sur mobiles (impact environnemental, comparaison avec les autres applications)
 
 ## - Quel est le problème abordé / à quel besoin répondez vous ?
 Dans l'ère de la révolution numérique nous avons changé nos habitudes, le téléphone prend une place importante. Nous l'utilisons pour divers usages tel que les réseaux sociaux.  Mais nous ne savons pas réellement quelles applications utilisent le plus de données. Serait-ce les réseaux sociaux que nous utilisons au quotidien qui consomment le plus ou les applications lambda ?
@@ -8,7 +8,7 @@ Toutes ces questions constituent notre problématique globale que nous mettrons 
 
 ## - À qui s’adresse la visualisation, quelles tâches seront effectuées au travers de votre projet ?
 Cette visualisation s'adresse à un public large mais plus particulièrement la population jeune.
-En effet les plus grands consommateurs sont les jeunes de l'ère numérique et de plus en plus d'adolescents possèdent un smartphone.
+En effet les plus grands consommateurs sont les jeunes de l'ère numérique et de plus en plus d'adolescents possèdent un smartphone comme le graphique ci dessous.
 
 ![](https://github.com/Aemiyh/dataviz/blob/master/photoWiki/adosmartphone.png)
 
@@ -28,17 +28,25 @@ Pour cela nous remplirons un tableau excel manuellement détaillant chaque jour 
 
 ## - Travaux important liés au projet
 Voici quelques projets et articles liés à notre sujet:
-
+#
 * Paloalto,Application Usage & Threat Report.
 Cette visualisation est un graphe à bulles intéractif comparant l'utilisation de plusieurs catégories d'applications.
-Il est en lien direct avec notre projet puisque nous nous intéressons à la consommation de données.
+Il est en lien direct avec notre projet puisque nous ferons aussi une comparaison entre catégories d'applications.
 
+En choisissant NetWorking dans la liste Datasets, on peut ainsi mettre en évidence la forte utilisation de plusieurs applications tel que Facebook, twitter, pinterest.
+
+Cette visualisation est intéressante car elle compare plusieurs catégories et met en évidence l'application utilisant le plus de données.
+
+On peut s'inspirer de cette visualisation aussi pour son panel de paramètres.
+
+![](https://github.com/Aemiyh/dataviz/blob/master/photoWiki/Screenshot%20from%202019-12-12%2015-14-02.png)
 
 Source: https://blog.paloaltonetworks.com/app-usage-risk-report-visualization/
 
+* 
 
 
-* https://www.axiocode.com/statistiques-application-mobile-2019/
+https://www.axiocode.com/statistiques-application-mobile-2019/
 
 
 
