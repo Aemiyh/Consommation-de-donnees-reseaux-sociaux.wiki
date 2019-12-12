@@ -1,21 +1,25 @@
 # Cahier d'avancement
 
-## 1. Situer le contexte
+## Démarrage du projet
+
+### 1. Situer le contexte
 Formuler au moins 10 questions             |  Votes
 :-------------------------:|:-------------------------:
 ![img1](https://raw.githubusercontent.com/Aemiyh/dataviz/master/photoWiki/img1-contexte.png) |  ![img2](https://raw.githubusercontent.com/Aemiyh/dataviz/master/photoWiki/img2-contexte.png)
 
-## 2. Brainstorming
+### 2. Brainstorming
 ![img3](https://github.com/Aemiyh/dataviz/blob/master/photoWiki/img3-brainstorming.png)
 
-## 3. Esquisser les données
+### 3. Esquisser les données
 
-## 4. Cibler
+### 4. Cibler
 meilleure idée             |  8 variations
 :-------------------------:|:-------------------------:
 ![](https://github.com/Aemiyh/dataviz/blob/master/photoWiki/img5-esquisse.png) | ![](https://github.com/Aemiyh/dataviz/blob/master/photoWiki/img6-crazy8.png)
 
-## 5. Raffiner
+### 5. Raffiner
 |    idée 1    |    idée 1    |    idée 1    |
 |     :---:    |     :---:    |     :---:    |
 |![](https://github.com/Aemiyh/dataviz/blob/master/photoWiki/img7-raffiner.png)|![](https://github.com/Aemiyh/dataviz/blob/master/photoWiki/img8-raffiner.png) |![](https://github.com/Aemiyh/dataviz/blob/master/photoWiki/img9-raffiner.png)|
+
+## Démarrage du projet
