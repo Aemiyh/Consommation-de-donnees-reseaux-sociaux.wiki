@@ -9,6 +9,10 @@ https://www.mediametrie.fr/fr/lannee-internet-2018
 
 https://www.businessofapps.com/data/app-statistics/
 
+https://hostingtribunal.com/blog/mobile-percentage-of-traffic/#gref
+
+https://www.fiercewireless.com/wireless/how-much-cellular-and-wi-fi-data-are-smartphone-users-consuming-and-which-apps-verizon-1
+
 ## Savoir en moyenne combien on consomme afin d'estimer ...
 https://www.echosdunet.net/dossiers/estimer-sa-consommation-internet-sur-smartphone
 
