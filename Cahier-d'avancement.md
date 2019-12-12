@@ -35,4 +35,10 @@ Parmis les 8 propositions nous avons choisi les 3 meilleures idées.
 |     :---:    |     :---:    |     :---:    |
 |![](https://github.com/Aemiyh/dataviz/blob/master/photoWiki/img7-raffiner.png)|![](https://github.com/Aemiyh/dataviz/blob/master/photoWiki/img8-raffiner.png) |![](https://github.com/Aemiyh/dataviz/blob/master/photoWiki/img9-raffiner.png)|
 
-## Démarrage du projet
+## Rendu intermédiaire 29/11
+* Finaliser le cadrage du projet (sujet, disponibilité des données, approche, etc.)
+* Identifier les travaux important liés au projet
+* Proposer les premières pistes de conception
+* Valider l'infrastructure technique
+
+## Document de cadrage 11/12
