@@ -3,8 +3,8 @@
 Vous trouverez ici toutes les étapes du projet, les liens utiles et le cahier d'avancement.
 
 Liens directs:
-[Le cahier d'avancement](https://github.com/Aemiyh/dataviz/wiki/Cahier-d'avancement)
-[https://github.com/Aemiyh/dataviz/wiki/Document-de-cadrage](Le document de cadrage)
-[Fichier Excel données](https://docs.google.com/spreadsheets/d/1nlA1_xWCFXZBu9FXIJWiCP2SZBmGFW1dCEwqQ26n15I/edit?ts=5df21810#gid=0)
+* [Le cahier d'avancement](https://github.com/Aemiyh/dataviz/wiki/Cahier-d'avancement)
+* [https://github.com/Aemiyh/dataviz/wiki/Document-de-cadrage](Le document de cadrage)
+* [Fichier Excel données](https://docs.google.com/spreadsheets/d/1nlA1_xWCFXZBu9FXIJWiCP2SZBmGFW1dCEwqQ26n15I/edit?ts=5df21810#gid=0)
 
-[Annexe](https://github.com/Aemiyh/dataviz/wiki/Annexe)
+* [Annexe](https://github.com/Aemiyh/dataviz/wiki/Annexe)
