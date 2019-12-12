@@ -29,7 +29,9 @@ meilleure idée             |  8 variations
 ![](https://github.com/Aemiyh/dataviz/blob/master/photoWiki/img5-esquisse.png) | ![](https://github.com/Aemiyh/dataviz/blob/master/photoWiki/img6-crazy8.png)
 
 ### 5. Raffiner
-|    idée 1    |    idée 1    |    idée 1    |
+Parmis les 8 propositions nous avons choisi les 3 meilleures idées.
+
+|    idée 1    |    idée 2    |    idée 3    |
 |     :---:    |     :---:    |     :---:    |
 |![](https://github.com/Aemiyh/dataviz/blob/master/photoWiki/img7-raffiner.png)|![](https://github.com/Aemiyh/dataviz/blob/master/photoWiki/img8-raffiner.png) |![](https://github.com/Aemiyh/dataviz/blob/master/photoWiki/img9-raffiner.png)|
 
