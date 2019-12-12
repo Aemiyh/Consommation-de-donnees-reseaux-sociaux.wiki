@@ -11,6 +11,7 @@ Formuler au moins 10 questions|  Votes
 ![img1](https://raw.githubusercontent.com/Aemiyh/dataviz/master/photoWiki/img1-contexte.png) |  ![img2](https://raw.githubusercontent.com/Aemiyh/dataviz/master/photoWiki/img2-contexte.png)
 
 ### 2. Brainstorming
+Nous avons ensuite esquisser des idées pour les 3 questions.
 
 ![img3](https://github.com/Aemiyh/dataviz/blob/master/photoWiki/img3-brainstorming.png)
 
