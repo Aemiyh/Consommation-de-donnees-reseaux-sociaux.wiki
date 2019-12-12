@@ -22,21 +22,29 @@ Dans ce projet, nous aborderons plusieurs points comme:
 ## - Sources de données choisies
 [en cours de collecte]
 Nous allons générer nous même le jeu de données en installant des applications tracker de consommation de données grâce à des applications tel que 3G Watchdog ou Glasswire.
-Pour cela nous remplirons un tableau excel détaillant chaque jour notre consommation que nous remplirons manuellement pendant une semaine (ou deux).
+Pour cela nous remplirons un tableau excel manuellement détaillant chaque jour notre consommation que nous remplirons pendant une semaine (ou deux).
 
 [Lien excel ici](https://docs.google.com/spreadsheets/d/1nlA1_xWCFXZBu9FXIJWiCP2SZBmGFW1dCEwqQ26n15I/edit?ts=5df21810#gid=0)
 
 ## - Travaux important liés au projet
-Collecte des données (nous allons créer notre propre jeu de données)
-Aborder les points essentielles en ce qui concerne la consommation de données actuelle.
-Une visualisation qui parle de la consommation de données (application mobile) :  lien vers la visualisation https://www.axiocode.com/statistiques-application-mobile-2019/
+Voici quelques projets et articles liés à notre sujet:
+
+* Paloalto,Application Usage & Threat Report.
+Cette visualisation est un graphe à bulles intéractif comparant l'utilisation de plusieurs catégories d'applications.
+Il est en lien direct avec notre projet puisque nous nous intéressons à la consommation de données.
+
+
+Source: https://blog.paloaltonetworks.com/app-usage-risk-report-visualization/
+
+
+
+* https://www.axiocode.com/statistiques-application-mobile-2019/
+
 
 
 ## - Organisation
 Nous avons mis en place git hub et du Google Drive 
 Pour les séances de travail durant les vacances on s'est fixé des séances chez Bouba le 22 le 23 le 27 et le 3 à la bibliothèque.
 Nous n'avons pas défini des rôles on se partage les taches à chaque étape et chacun touche à toute les parties (Développement, Design, traitement de données ...)
-
-
 
 ## - Scan des esquisses finales
