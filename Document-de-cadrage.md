@@ -76,9 +76,18 @@ Cette article peut être donc utile dans notre démarche pour démontrer le gran
 source: https://themanifest.com/app-development/mobile-app-usage-statistics-2018
 ***************************************************************
 ## Organisation
-Nous avons mis en place git hub et du Google Drive 
-Pour les séances de travail durant les vacances on s'est fixé des séances chez Boubacar le 22 le 23 le 27 et le 3 à la bibliothèque.
-Nous n'avons pas défini des rôles on se partage les taches à chaque étape et chacun touche à toute les parties (Développement, Design, traitement de données ...)
+* Quels moyens de communications avez vous mis en place (email, tracking github, slack...) ?
+Nous avons ce dépôt github que nous complétons au fur et à mesure des séances.
+En terme d'organisation, nous correspondons principalement via WhatsApp ou par mail.
+NOus avons aussi créé des dossiers et documents partagés dans un google Drive.
+
+* Quelles sessions de travail avez vous prévu hors du cours d’ici au 9 janvier ?
+Nous avons prévu de se retrouver chez l'un de nous entre le 22 et 27 Décembre pour travailler et de réserver une salle de travail à partir du 3 Janvier.
+Sinon, nous travaillerons dès qu'il y a un créneau de libre dans une salle de TP à Nautibus.
+
+* Quels rôles avez vous identifiés au sein du groupe (design, développement D3, pré-traitement des données, suivi, etc.) ?
+Nous n'avons pas encore défini des rôles. Notre méthode de travail est de se partager les tâches à chaque étape et chacun travaille aussi selon ses compétences (Développement, Design, traitement de données, rédaction ...)
+
 ***************************************************************
 
 ## Scan des esquisses finales
