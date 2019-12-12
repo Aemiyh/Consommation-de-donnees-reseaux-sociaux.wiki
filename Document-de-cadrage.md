@@ -27,6 +27,9 @@ Pour cela nous remplirons un tableau excel détaillant chaque jour notre consomm
 [Lien excel ici](https://docs.google.com/spreadsheets/d/1nlA1_xWCFXZBu9FXIJWiCP2SZBmGFW1dCEwqQ26n15I/edit?ts=5df21810#gid=0)
 
 ## - Travaux important liés au projet
+Collecte des données (nous allons créer notre propre jeu de données)
+Aborder les points essentielles en ce qui concerne la consommation de données actuelle.
+
 
 ## - Organisation
 
