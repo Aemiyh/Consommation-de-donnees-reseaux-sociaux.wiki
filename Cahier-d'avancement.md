@@ -1,5 +1,3 @@
-# Cahier d'avancement
-
 ## Démarrage du projet 22/11
 
 ### 1. Situer le contexte
