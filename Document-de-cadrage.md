@@ -31,6 +31,12 @@ Collecte des données (nous allons créer notre propre jeu de données)
 Aborder les points essentielles en ce qui concerne la consommation de données actuelle.
 
 
+
 ## - Organisation
+Nous avons mis en place github et du google drive 
+Pour les séances de travail durant les vacances on s'est fixé des séances chez Bouba le 22 le 23 le 27 et le 3 à la bibliothèque.
+Nous n'avons pas défini des roles on se partage les taches à chaque etape et chacun touche à toute les parties (Developpement, Design, traitement de données ...)
+
+
 
 ## - Scan des esquisses finales
