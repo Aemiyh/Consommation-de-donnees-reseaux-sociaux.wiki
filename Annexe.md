@@ -7,6 +7,8 @@ https://www.comscore.com/layout/set/popup/Request/Presentations/2017/The-2017-US
 
 https://www.mediametrie.fr/fr/lannee-internet-2018
 
+https://www.businessofapps.com/data/app-statistics/
+
 ## Savoir en moyenne combien on consomme afin d'estimer ...
 https://www.echosdunet.net/dossiers/estimer-sa-consommation-internet-sur-smartphone
 
