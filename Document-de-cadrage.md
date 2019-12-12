@@ -44,8 +44,16 @@ On peut s'inspirer de cette visualisation aussi pour son panel de paramètres.
 
 Source: https://blog.paloaltonetworks.com/app-usage-risk-report-visualization/
 
-* ### 
+* ### Mobile App Research: What Do Millennials Want From An App?
+Cet article montre les principaux facteurs à prendre en compte pour conserver ou non une application mobile.37% des millenniales ont déclaré qu’une utilisation excessive des données était un facteur décisif pour elles. Pokemon Go en est un parfait exemple. L’application était un succès viral, mais les utilisateurs étaient constamment frustrés par la quantité de données qu’elle absorbait, et beaucoup l’ont supprimée.
 
+Cet article peut nous aidé à mettre en évidence l'utilisation importante de données par les utilisateurs.
+
+L'infographie associée peut aussi nous donner des idées notre visualisation, notamment sous la forme de storytelling.
+
+[img]
+
+source:https://mindsea.com/millennials-app-research/
 
 * ### Market reach of the most popular mobile app categories in the United States as of September 2019
 Cette visualisation montre que 97,9% des applications téléchargées dans l'app store sont des applications de communication et social.
