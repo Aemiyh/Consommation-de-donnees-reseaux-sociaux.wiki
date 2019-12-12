@@ -29,8 +29,9 @@ Pour cela nous remplirons un tableau excel manuellement détaillant chaque jour 
 [Lien excel ici](https://docs.google.com/spreadsheets/d/1nlA1_xWCFXZBu9FXIJWiCP2SZBmGFW1dCEwqQ26n15I/edit?ts=5df21810#gid=0)
 ***************************************************************
 ## Travaux important liés au projet
+
 Voici quelques projets et articles liés à notre sujet:
-#
+
 * ### Paloalto,Application Usage & Threat Report.
 
 Cette visualisation est un graphe à bulles intéractif comparant l'utilisation de plusieurs catégories d'applications.
@@ -53,7 +54,7 @@ Cet article peut nous aidé à mettre en évidence l'utilisation importante de d
 
 L'infographie associée peut aussi nous donner des idées notre visualisation, notamment sous la forme de storytelling.
 
-[img]
+![](https://github.com/Aemiyh/dataviz/blob/master/photoWiki/Screenshot%20from%202019-12-12%2016-36-56.png)
 
 source:https://mindsea.com/millennials-app-research/
 
@@ -61,7 +62,7 @@ source:https://mindsea.com/millennials-app-research/
 Cette visualisation montre que 97,9% des applications téléchargées dans l'app store sont des applications de communication et social.
 On peut se servir de ce type de graphe (Bar Charts) et données pour mettre en évidence l'importance des réseaux sociaux.
 
-[img]
+![](https://github.com/Aemiyh/dataviz/blob/master/photoWiki/Screenshot%20from%202019-12-12%2016-39-41.png)
 
 source: https://www.statista.com/statistics/579302/top-app-categories-usa-reach/
 
@@ -70,7 +71,7 @@ Selon une étude de The Manifest, 39% des utilisateurs de smartphones ont indiqu
 
 Cette article peut être donc utile dans notre démarche pour démontrer le grand impact des réseaux sociaux et leur forte utilisation.
 
-[img]
+![](https://github.com/Aemiyh/dataviz/blob/master/photoWiki/Screenshot%20from%202019-12-12%2016-40-51.png)
 
 source: https://themanifest.com/app-development/mobile-app-usage-statistics-2018
 
@@ -78,7 +79,7 @@ https://www.axiocode.com/statistiques-application-mobile-2019/
 ***************************************************************
 ## Organisation
 Nous avons mis en place git hub et du Google Drive 
-Pour les séances de travail durant les vacances on s'est fixé des séances chez Bouba le 22 le 23 le 27 et le 3 à la bibliothèque.
+Pour les séances de travail durant les vacances on s'est fixé des séances chez Boubacar le 22 le 23 le 27 et le 3 à la bibliothèque.
 Nous n'avons pas défini des rôles on se partage les taches à chaque étape et chacun touche à toute les parties (Développement, Design, traitement de données ...)
-
+***************************************************************
 ## Scan des esquisses finales
