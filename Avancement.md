@@ -1,13 +1,17 @@
 # Cahier d'avancement
 
-## Démarrage du projet
+## Démarrage du projet 22/11
 
 ### 1. Situer le contexte
-Formuler au moins 10 questions             |  Votes
+Nous avons formuler 10 questions sur le thème principal dont nous voulions travailler en surlignant les mots clés importants. Nous avons ensuite choisi 3 questions parmis les 10 qui nous semblait les plus pertinentes.
+
+
+Formuler au moins 10 questions|  Votes
 :-------------------------:|:-------------------------:
 ![img1](https://raw.githubusercontent.com/Aemiyh/dataviz/master/photoWiki/img1-contexte.png) |  ![img2](https://raw.githubusercontent.com/Aemiyh/dataviz/master/photoWiki/img2-contexte.png)
 
 ### 2. Brainstorming
+
 ![img3](https://github.com/Aemiyh/dataviz/blob/master/photoWiki/img3-brainstorming.png)
 
 ### 3. Esquisser les données
