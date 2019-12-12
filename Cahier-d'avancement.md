@@ -16,8 +16,14 @@ Nous avons ensuite esquisser des idées pour les 3 questions.
 ![img3](https://github.com/Aemiyh/dataviz/blob/master/photoWiki/img3-brainstorming.png)
 
 ### 3. Esquisser les données
+Pour esquisser les données nous avons scinder notre problème en 3 colonnes:
+* Quelles données avons-nous?
+* Quelles données voudrions-nous?
+* Quelles données pouvons-nous simuler/créer?
 
 ### 4. Cibler
+Nous avons ensuite pris notre meilleure idée que nous avons esquisser et chacun a imaginer 2 variations différentes.
+
 meilleure idée             |  8 variations
 :-------------------------:|:-------------------------:
 ![](https://github.com/Aemiyh/dataviz/blob/master/photoWiki/img5-esquisse.png) | ![](https://github.com/Aemiyh/dataviz/blob/master/photoWiki/img6-crazy8.png)
