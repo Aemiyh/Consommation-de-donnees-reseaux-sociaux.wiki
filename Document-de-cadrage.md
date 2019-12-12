@@ -29,7 +29,7 @@ Pour cela nous remplirons un tableau excel détaillant chaque jour notre consomm
 ## - Travaux important liés au projet
 Collecte des données (nous allons créer notre propre jeu de données)
 Aborder les points essentielles en ce qui concerne la consommation de données actuelle.
-Une visualisation qui parle de la consommation de données (application mobile) :  lien de l'article https://www.axiocode.com/statistiques-application-mobile-2019/
+Une visualisation qui parle de la consommation de données (application mobile) :  lien vers la visualisation https://www.axiocode.com/statistiques-application-mobile-2019/
 
 
 ## - Organisation
