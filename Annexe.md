@@ -1,1 +1,8 @@
 Liens utiles
+https://www.blogdumoderateur.com/comscore-mobile-app-report-2017/
+
+https://www.axiocode.com/statistiques-application-mobile-2019/
+
+https://www.comscore.com/layout/set/popup/Request/Presentations/2017/The-2017-US-Mobile-App-Report?logo=0&c=12?utm_campaign=CONFIRMED_OPT_IN_AUTO_RESPONDER_ALL&utm_medium=email&utm_source=comscore_elq_OCT2018_OPTIN_CONFIRMATION_CONTENT_ALL_AR
+
+https://www.mediametrie.fr/fr/lannee-internet-2018
