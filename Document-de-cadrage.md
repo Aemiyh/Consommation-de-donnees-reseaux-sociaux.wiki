@@ -29,7 +29,8 @@ Pour cela nous remplirons un tableau excel manuellement détaillant chaque jour 
 ## - Travaux important liés au projet
 Voici quelques projets et articles liés à notre sujet:
 #
-* Paloalto,Application Usage & Threat Report.
+* ### Paloalto,Application Usage & Threat Report.
+
 Cette visualisation est un graphe à bulles intéractif comparant l'utilisation de plusieurs catégories d'applications.
 Il est en lien direct avec notre projet puisque nous ferons aussi une comparaison entre catégories d'applications.
 
@@ -43,8 +44,25 @@ On peut s'inspirer de cette visualisation aussi pour son panel de paramètres.
 
 Source: https://blog.paloaltonetworks.com/app-usage-risk-report-visualization/
 
-* 
+* ### 
 
+
+* ### Market reach of the most popular mobile app categories in the United States as of September 2019
+Cette visualisation montre que 97,9% des applications téléchargées dans l'app store sont des applications de communication et social.
+On peut se servir de ce type de graphe (Bar Charts) et données pour mettre en évidence l'importance des réseaux sociaux.
+
+[img]
+
+source: https://www.statista.com/statistics/579302/top-app-categories-usa-reach/
+
+* ### Mobile App Usage Statistics 2018
+Selon une étude de The Manifest, 39% des utilisateurs de smartphones ont indiqué que les applications de réseaux sociaux étaient les plus fréquemment utilisées, suivis des applications de communication et des applications de jeu à 10% chacune. En d’autres termes, environ 50% des propriétaires de smartphones utilisent leurs appareils mobiles avant tout pour se connecter avec leurs amis et leur famille.
+
+Cette article peut être donc utile dans notre démarche pour démontrer le grand impact des réseaux sociaux et leur forte utilisation.
+
+[img]
+
+source: https://themanifest.com/app-development/mobile-app-usage-statistics-2018
 
 https://www.axiocode.com/statistiques-application-mobile-2019/
 
