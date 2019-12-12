@@ -20,7 +20,11 @@ Dans ce projet, nous aborderons plusieurs points comme:
 * Sensibiliser l'utilisation excessive des applications à travers notre visualisation.
 
 ## - Sources de données choisies
-[en cours de recherche]
+[en cours de collecte]
+Nous allons générer nous même le jeu de données en installant des applications tracker de consommation de données grâce à des applications tel que 3G Watchdog ou Glasswire.
+Pour cela nous remplirons un tableau excel détaillant chaque jour notre consommation que nous remplirons manuellement pendant une semaine (ou deux).
+
+[Lien excel ici](https://docs.google.com/spreadsheets/d/1nlA1_xWCFXZBu9FXIJWiCP2SZBmGFW1dCEwqQ26n15I/edit?ts=5df21810#gid=0)
 
 ## - Travaux important liés au projet
 
