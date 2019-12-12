@@ -10,10 +10,17 @@ Toutes ces questions constituent notre problématique globale que nous mettrons 
 Cette visualisation s'adresse à un public large mais plus particulièrement la population jeune.
 En effet les plus grands consommateurs sont les jeunes de l'ère numérique et de plus en plus d'adolescents possèdent un smartphone.
 
-
+![](https://github.com/Aemiyh/dataviz/blob/master/photoWiki/adosmartphone.png)
 
 source: https://www.blogdumoderateur.com/usage-smartphone-reseaux-sociaux-ados-2018/
+
+Dans ce projet, nous aborderons plusieurs points comme:
+* La pollution numérique (c'est à dire l'impact environnemental des données)
+* La comparaison de la consommation des données entre les réseaux sociaux VS autres applications (Facebook VS Gmail par exemple).
+* Sensibiliser l'utilisation excessive des applications à travers notre visualisation.
+
 ## - Sources de données choisies
+[en cours de recherche]
 
 ## - Travaux important liés au projet
 
