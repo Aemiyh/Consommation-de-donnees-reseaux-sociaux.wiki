@@ -74,12 +74,12 @@ Cette article peut être donc utile dans notre démarche pour démontrer le gran
 ![](https://github.com/Aemiyh/dataviz/blob/master/photoWiki/Screenshot%20from%202019-12-12%2016-40-51.png)
 
 source: https://themanifest.com/app-development/mobile-app-usage-statistics-2018
-
-https://www.axiocode.com/statistiques-application-mobile-2019/
 ***************************************************************
 ## Organisation
 Nous avons mis en place git hub et du Google Drive 
 Pour les séances de travail durant les vacances on s'est fixé des séances chez Boubacar le 22 le 23 le 27 et le 3 à la bibliothèque.
 Nous n'avons pas défini des rôles on se partage les taches à chaque étape et chacun touche à toute les parties (Développement, Design, traitement de données ...)
 ***************************************************************
+
 ## Scan des esquisses finales
+[Lien prochain vers maquettes]
