@@ -44,3 +44,8 @@ Parmis les 8 propositions nous avons choisi les 3 meilleures idées.
 
 ## Peer review (Évaluation entre groupes) 18/12
 [Critique du travail du groupe 4](https://docs.google.com/document/d/1Q_VG8BkiByoQDVzJl3BRQZe4PhLdL9cYnJB6cXxv9-c/edit?usp=sharing)
+
+## Avancement projet (à partir du 20/12 au - )
+* Avancement dans le remplissage des données sur le fichier excel.
+* Mise en place d'une maquette pour l'aide à la conception.
+* Début avancement code.
