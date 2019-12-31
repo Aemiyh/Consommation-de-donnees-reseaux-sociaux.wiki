@@ -41,3 +41,6 @@ Parmis les 8 propositions nous avons choisi les 3 meilleures idées.
 
 ## Document de cadrage 11/12
 [Document de cadrage sur ce lien](https://github.com/Aemiyh/dataviz/wiki/Document-de-cadrage)
+
+## Peer review (Évaluation entre groupes) 18/12
+[Critique du travail du groupe 4](https://docs.google.com/document/d/1Q_VG8BkiByoQDVzJl3BRQZe4PhLdL9cYnJB6cXxv9-c/edit?usp=sharing)
