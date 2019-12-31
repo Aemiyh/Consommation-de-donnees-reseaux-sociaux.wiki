@@ -91,4 +91,5 @@ Nous n'avons pas encore défini des rôles. Notre méthode de travail est de se 
 ***************************************************************
 
 ## Scan des esquisses finales
-[Lien prochain vers maquettes]
+Nous avons réalisé une maquette sur Draw.io pour nous donner une idée approximative de ce que nous voulions réaliser et nous guider dans sa mise en place/réalisation:
+![](https://github.com/Aemiyh/dataviz/blob/master/photoWiki/Dataviz_maquette_grp19.png)
