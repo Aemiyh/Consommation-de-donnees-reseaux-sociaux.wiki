@@ -88,6 +88,7 @@ Sinon, nous travaillerons dès qu'il y a un créneau de libre dans une salle de 
 * Quels rôles avez vous identifiés au sein du groupe (design, développement D3, pré-traitement des données, suivi, etc.) ?
 Nous n'avons pas encore défini des rôles. Notre méthode de travail est de se partager les tâches à chaque étape et chacun travaille aussi selon ses compétences (Développement, Design, traitement de données, rédaction ...)
 
+
 ***************************************************************
 
 ## Scan des esquisses finales
