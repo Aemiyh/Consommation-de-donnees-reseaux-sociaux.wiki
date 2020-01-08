@@ -51,11 +51,11 @@ Parmis les 8 propositions nous avons choisi les 3 meilleures idées.
 * Traitement des données.
 * Début avancement code.
 
-## Développement des( 5/01 - 8/01)
-* Graphe comparatif des différents applications mobiles
-* Rédaction des textes explicatives des différentes visualisation
+## Développement( 5/01 - 8/01)
+* Graphe comparatif des différentes applications mobiles
+* Rédaction des textes explicatives des différentes visualisations
 * Explications brève du sujet 
-* Mise en place de la partie environnement (HTML)
-
+* Mise en place de la partie environnement
 * Rédaction du ReadMe 
+* Modifications de certains choix de visualisation par manque d'information dans notre jeu de données (Nous voulions faire un graphe comparatif de la consommation des données en fonction de l'age. Mais  avons créer notre jeux de données à la main et nous n'étions que trois à remplir le jeux de données) 
 
