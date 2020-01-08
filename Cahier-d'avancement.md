@@ -45,7 +45,17 @@ Parmis les 8 propositions nous avons choisi les 3 meilleures idées.
 ## Peer review (Évaluation entre groupes) 18/12
 [Critique du travail du groupe 4](https://docs.google.com/document/d/1Q_VG8BkiByoQDVzJl3BRQZe4PhLdL9cYnJB6cXxv9-c/edit?usp=sharing)
 
-## Avancement projet (à partir du 20/12 au - 6/12)
+## Avancement projet (à partir du 20/12 au - 4/01)
 * Avancement dans le remplissage des données sur le fichier excel.
 * Mise en place d'une maquette pour l'aide à la conception (voir maquette dans le document de cadrage)
+* Traitement des données.
 * Début avancement code.
+
+## Développement des( 5/01 - 8/01)
+* Graphe comparatif des différents applications mobiles
+* Rédaction des textes explicatives des différentes visualisation
+* Explications brève du sujet 
+* Mise en place de la partie environnement (HTML)
+
+* Rédaction du ReadMe 
+
