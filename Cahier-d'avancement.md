@@ -59,3 +59,13 @@ Parmis les 8 propositions nous avons choisi les 3 meilleures idées.
 * Rédaction du ReadMe 
 * Modifications de certains choix de visualisation par manque d'information dans notre jeu de données (Nous voulions faire un graphe comparatif de la consommation des données en fonction de l'age. Mais  avons créer notre jeux de données à la main et nous n'étions que trois à remplir le jeux de données) 
 
+## Soutenance (09/01)
+Remarque soulevée pendant la soutenance:
+Graphe:
+* enlever les noeuds de la partie de gauche qui n'est pas pertinent. ("App")
+* généraliser ou détailler les pourcentages (par exemple on a regroupé les browser alors qu'on a détaillé les réseaux sociaux).
+
+Environnement:
+* ajouter des légendes aux images
+* centrer les images
+* modifier code couleur
