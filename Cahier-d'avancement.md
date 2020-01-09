@@ -70,3 +70,5 @@ Environnement:
 * ajouter des légendes aux images
 * centrer les images
 * modifier code couleur
+
+Intégrer le scatter plot dans la visualisation.
