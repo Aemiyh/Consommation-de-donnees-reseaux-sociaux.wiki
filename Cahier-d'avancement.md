@@ -61,6 +61,7 @@ Parmis les 8 propositions nous avons choisi les 3 meilleures idées.
 
 ## Soutenance (09/01)
 Remarque soulevée pendant la soutenance:
+
 Graphe:
 * enlever les noeuds de la partie de gauche qui n'est pas pertinent. ("App")
 * généraliser ou détailler les pourcentages (par exemple on a regroupé les browser alors qu'on a détaillé les réseaux sociaux).
