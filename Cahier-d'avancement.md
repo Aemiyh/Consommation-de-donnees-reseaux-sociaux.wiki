@@ -72,3 +72,16 @@ Environnement:
 * modifier code couleur
 
 Intégrer le scatter plot dans la visualisation.
+
+Ce qu’on a réussi à faire/ pas réussi à faire et pourquoi.
+
+## Rendu final (17/01)
+
+Modifications effectuées:
+* Distinction entre les applications et simplification du dendogramme.
+* Expliquer la collecte des données: nous avons créé une section “Explication de collecte du jeu de données” où nous expliquons comment nous avons pu faire notre propre jeu de données et avec quels moyens/outils.
+* Référence des données dans la partie “Le saviez vous” et document attribuant les crédits aux auteurs des images vectorielles.
+
+Modifications non effectuées
+* Faire un lien entre les différents graphiques (donut graph, plot…) et intégrer le scatter plot.
+*  Réduire la taille des icônes du treemap : plusieurs problèmes se sont posés pendant la modification notamment le changement de dimension des images qui n'affectent pas la taille des icônes ainsi que la modification du code CSS (le scale s’effectuait sur les images de la légende et des rectangle.)
